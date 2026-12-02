@@ -95,3 +95,74 @@ Where:
 │  • Bilingual Engine (EN / বাংলা) + Web Speech + Web Audio Sonification  │
 │  • CAP Emergency SOS Dispatch & Printable A4 Municipal PDF Generator    │
 └─────────────────────────────────────────────────────────────────────────┘
+## 🛠️ Tech Stack
+
+| Layer | Technologies & APIs |
+| :--- | :--- |
+| **Frontend & UI** | HTML5, CSS3 (Aerospace Glassmorphism), Vanilla JavaScript (ES6+), Tailwind CSS, Lucide Icons |
+| **Geospatial & Mapping** | Leaflet.js, Leaflet.heat, ArcGIS World Imagery Tiles, OpenStreetMap Nominatim |
+| **Data Visualization** | Chart.js (Diurnal Thermal & Irradiance Curves), HTML5 Canvas |
+| **Telemetry & Earth APIs** | NASA Open APIs (ECOSTRESS / Landsat-9 Models / APOD), Open-Meteo NWP API, OpenAQ v3 API |
+| **Accessibility & Alerts** | Web Speech API (EN/BN Synthesis), Web Audio API (Thermal Sonification), CAP SMS/Telegram Protocol |
+
+---
+
+## 📂 Project Structure
+
+```text
+EcoShield.AI/
+├── index.html                  # Main Mission-Control WebGIS Dashboard & Modals
+├── css/
+│   └── style.css               # Aerospace dark glassmorphic theme & print report styles
+├── js/
+│   └── app.js                  # Multi-sensor API pipelines, LST math engine, Policy Simulator & UI state
+├── assets/                     # Screenshots, icons, and visual documentation
+└── README.md                   # Project documentation
+```
+
+---
+
+## ⚡ Quick Start & Deployment
+
+EcoShield.AI requires **no backend build step or API paywalls** to run locally or deploy on static edge networks (Vercel, Netlify, GitHub Pages).
+
+### Run Locally
+
+1. **Clone the repository:**
+   ```bash
+   git clone [https://github.com/tanaybiswas-exe/EcoShield.AI.git](https://github.com/tanaybiswas-exe/EcoShield.AI.git)
+   cd EcoShield.AI
+   ```
+
+2. **Launch a local development server:**
+   * **Using VS Code Live Server:** Right-click `index.html` → **Open with Live Server**.
+   * **Or using Python:**
+     ```bash
+     python -m http.server 8080
+     ```
+     Then open `http://localhost:8080` in your browser.
+
+### Usage Tips
+* Click **any location on the global map** to inspect live satellite and weather telemetry for that coordinate.
+* Click **`IN-SITU GPS`** in the top navigation bar to lock onto your current neighborhood microclimate.
+* Toggle **`বাংলা (BN)`** to switch the entire observatory and voice advisories into Bangla.
+* Open **`Tools`** in the top-right header to access **Audio Sonification**, **NASA Earth/Space Spotlight**, **CAP Alert Dispatch**, and **Print Municipal Report (PDF)**.
+
+---
+
+## 🔭 Future Roadmap
+
+- [ ] **Direct NASA AppEEARS / Google Earth Engine Ingestion:** Automated streaming of 70m resolution ECOSTRESS Level-2 Land Surface Temperature granules.
+- [ ] **Edge-AI 7-Day Heatwave Forecasting:** Lightweight time-series ML models trained on historical ERA5 heatwave records to predict neighborhood-level mortality spikes.
+- [ ] **Municipal SMS Gateway Integration:** Automated Twilio/SMS early-warning broadcasts registered for outdoor construction and agricultural worker cooperatives.
+
+---
+
+## 👨‍💻 Author & Developer
+
+**Tanay Biswas Bandhan**  
+*B.Sc. in Software Engineering — Daffodil International University*  
+*Student ID: `253-35-094`*
+
+* **GitHub:** [@tanaybiswas-exe](https://github.com/tanaybiswas-exe)
+* **Email:** [tanaybiswas705@gmail.com](mailto:tanaybiswas705@gmail.com)
