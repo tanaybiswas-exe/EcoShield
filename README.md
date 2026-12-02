@@ -163,6 +163,6 @@ EcoShield.AI requires **no backend build step or API paywalls** to run locally o
 **Tanay Biswas Bandhan**  
 *B.Sc. in Software Engineering — Daffodil International University*  
 *Student ID: `253-35-094`*
-
+* **Portfolio Website:** [tanay-dev.netlify.app](https://tanay-dev.netlify.app/)
 * **GitHub:** [@tanaybiswas-exe](https://github.com/tanaybiswas-exe)
 * **Email:** [tanaybiswas705@gmail.com](mailto:tanaybiswas705@gmail.com)
